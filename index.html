@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="icon.png" />
-  <title>Wayd — Applied AI Research Lab</title>
+  <title>Wayd — AI Safety and Formal Verification Research Lab</title>
   <style>
     @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&family=Oswald:wght@500&display=swap");
 
@@ -108,18 +108,17 @@
     }
 
     .logo-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 20px;
-      justify-items: center;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px 60px;
+      justify-content: center;
       align-items: center;
-      margin: 30px 0;
-      width: 100%;
-      max-width: 600px;
+      margin: 30px auto;
+      max-width: 460px;
     }
 
     .logo-grid img {
-      max-width: 100px;
+      width: 100px;
       max-height: 50px;
       object-fit: contain;
       transition: transform 0.3s ease;
@@ -168,7 +167,8 @@
       }
 
       .logo-grid {
-        grid-template-columns: repeat(2, 1fr);
+        max-width: 320px;
+        column-gap: 40px;
       }
 
       .about-section {
@@ -184,7 +184,7 @@
   <div class="main-content">
     <img src="wayd.png" alt="wayd logo" class="logo" id="logo" />
     <div class="tagline">
-      An applied AI research lab.
+      We’re an AI safety and formal verification research lab.
     </div>
     <div class="video-container">
       <video autoplay loop muted playsinline id="myVideo">
@@ -201,7 +201,6 @@
       </p>
       <div class="logo-grid">
         <img src="logos/spacex.png" alt="SpaceX" />
-        <img src="logos/openai.png" alt="OpenAI" />
         <img src="logos/instagram.png" alt="Instagram" />
         <img src="logos/cursor.png" alt="Cursor" />
         <img src="logos/pinterest.png" alt="Pinterest" />
